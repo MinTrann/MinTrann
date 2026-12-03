@@ -1,32 +1,173 @@
- <p align="center">
+
+<!-- ==================== HEADER ==================== -->
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4338ca,100:0891b2&height=260&section=header&text=TRAN%20NHAT%20MIN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Design%20-%20Develop%20-%20Innovate&descAlignY=58&descSize=17"/>
+</div>
+
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&duration=2000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+Tran+Nhat+Min&repeat=true&cursor=true&cursorChar=%7C" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Hi+there!+Welcome+to+my+GitHub;Building+ideas+into+digital+experiences;Passionate+about+Full-Stack+Development;Linux+and+Open+Source+Enthusiast;Always+Learning+Always+Building" alt="Typing SVG"/>
   </a>
-</p>
-<!-- <h1 align="center">Hi 👋, I'm Tran Nhat Min</h1> -->
-<h3 align="center">A passionate full-stack developer bringing ideas to life.</h3>
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=A+passionate+full-stack+developer+👨‍💻;Loves+Linux+%26+Open+Source+💡;Coffee+%2B+Code+%3D+❤️;Always+learning+new+things+🚀&repeat=true" alt="Typing SVG" />
+</div>
+
+<!-- ==================== SOCIAL LINKS ==================== -->
+
+<div align="center">
+  <a href="https://github.com/MinTrann">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-</p>
+  <img src="https://img.shields.io/github/followers/mintrann?style=for-the-badge&logo=github&label=Followers&color=4338ca"/>
+  <img src="https://komarev.com/ghpvc/?username=mintrann&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge"/>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mintrann&label=Profile%20views&color=0e75b6&style=flat" alt="mintrann" /> </p>
+<br/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mintrann" alt="mintrann" /></a> </p>
+<!-- ==================== ABOUT ME ==================== -->
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/min trần" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="min trần" height="30" width="40" /></a>
-</p>
+> Turning ideas into meaningful digital experiences through clean code and modern technologies.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.vagrantup.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/> </a> </p>
+```javascript
+const developer = {
+    name: "Tran Nhat Min",
+    role: "Full-Stack Developer",
+    location: "Vietnam 🇻🇳",
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mintrann&show_icons=true&locale=en&layout=compact" alt="mintrann" /></p>
+    interests: [
+        "Web Development",
+        "Software Engineering",
+        "Linux & Open Source",
+        "UI/UX Design"
+    ],
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mintrann&show_icons=true&locale=en" alt="mintrann" /></p>
+    currentlyLearning: [
+        "System Design",
+        "Cloud Computing",
+        "DevOps",
+        "Software Architecture"
+    ],
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mintrann&" alt="mintrann" /></p>
+    mindset: "Learn. Build. Improve."
+};
+```
+
+- 💻 Passionate about building modern web applications.
+- 🌱 Continuously learning new technologies and best practices.
+- 🐧 Interested in Linux and open-source technologies.
+- 🎨 Enjoy combining functionality with beautiful user interfaces.
+- 🚀 Always exploring better ways to solve problems.
+
+<!-- ==================== TECH STACK ==================== -->
+
+## ⚡ Technology Stack
+
+<div align="center">
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,sass,vite&theme=dark&perline=8"/>
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,java,spring&theme=dark&perline=8"/>
+
+### 🗄️ Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase,aws,azure&theme=dark&perline=8"/>
+
+### 🛠️ DevOps & Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,powershell,vscode,postman&theme=dark&perline=8"/>
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,php&theme=dark&perline=8"/>
+
+### 🎯 Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark&perline=8"/>
+
+</div>
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/MinTrann?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-4338ca?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| 🛍️ **Garment Store** | E-commerce and store management system | Full-Stack, MongoDB |
+| 🎵 **Music Streaming** | Music streaming and playlist management | React, Node.js, MongoDB |
+| 🧋 **Milk Tea Shop** | Store and product management system | Laravel, MySQL |
+| 🔗 **URL Shortener** | URL shortening and link management | PHP, PostgreSQL |
+| ✅ **Task Manager** | Task management web application | MERN Stack |
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mintrann&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github&include_all_commits=true"/>
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mintrann&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=mintrann&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8"/>
+</div>
+
+<!-- ==================== ACTIVITY GRAPH ==================== -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mintrann&bg_color=0d1117&color=38bdf8&line=818cf8&point=ffffff&area=true&hide_border=true&area_color=4338ca"/>
+</div>
+
+<!-- ==================== TROPHIES ==================== -->
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=mintrann&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6"/>
+</div>
+
+<!-- ==================== SNAKE ANIMATION ==================== -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MinTrann/MinTrann/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MinTrann/MinTrann/output/github-contribution-grid-snake.svg"/>
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/MinTrann/MinTrann/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</div>
+
+<!-- ==================== QUOTE ==================== -->
+
+<div align="center">
+
+  ### ✨ Developer Mindset
+
+  *"The best way to learn is to build, break, and rebuild."*
+
+  **Always learning. Always building. Always improving.**
+
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4338ca,100:0891b2&height=120&section=footer"/>
+</div>
